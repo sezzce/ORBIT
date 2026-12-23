@@ -1,0 +1,84 @@
+﻿ORBIT 1.9.4    /    ALT-Adaptive
+Windows interface by Erik Bjorn
+© 2026 Erik Bjorn
+Contact and commercial licensing • sezzce@gmail.com
+
+FOR ANGELINA, IN RUSSIA
+
+When distance and restrictions made even a simple call uncertain, I began
+building this interface. I wanted to hear the small things again, the pause
+before thy laughter, the sleepy way thou sayest my name. I made ORBIT to
+keep our love close across the miles.
+
+    Though many a mile divide thy hand from mine,
+    And gates be drawn where once our words passed free,
+    I set this little planet forth to shine
+    And bear my quiet good night home to thee.
+
+    Let others count the stars that light the blue.
+    I count the hours till I may speak with you.
+
+                                                      Erik Bjorn
+
+INTERFACE LICENSE
+
+You may download, install, run and keep backup copies of this release
+of the ORBIT interface for your own use, free of charge.
+
+For resale, redistribution or inclusion of the original ORBIT interface
+in another product, contact Erik Bjorn at sezzce@gmail.com for permission.
+Rights in the original contributions owned by Erik Bjorn are reserved
+except as granted here or under applicable law. Future releases may be
+offered on different terms.
+
+THIRD-PARTY MATERIAL
+
+This notice applies only to the original ORBIT interface contributions.
+It does not restrict rights granted under the separate licenses of Flowseal,
+zapret2, WinDivert, Cygwin or other third-party components. Their notices
+and source references are included in Licenses. ORBIT is an independent
+interface and is not an official Discord, YouTube or Flowseal product.
+
+The Classic theme uses CC0 music by Holizna. The Demonic soundtrack,
+Iron Portcullis, and the supplied artwork are separate works included
+with permission. Rights remain with their respective holders. See
+Licenses/Music.txt for credits and the scope of the CC0 dedication.
+
+РУССКАЯ ВЕРСИЯ
+
+Интерфейс ORBIT создал Эрик Бьорн (Erik Bjorn).
+© 2026 Erik Bjorn • sezzce@gmail.com
+
+Посвящается Ангелине, живущей в России
+
+Я начал делать ORBIT, когда из-за расстояния и ограничений стало трудно
+даже созвониться. Мне хотелось снова слышать, как ты замираешь на миг
+перед смехом и как сонно произносишь моё имя.
+
+    Пускай закрыты на пути врата,
+    Пускай ладоням нашим не коснуться,
+    Я звёздочку зажёг, чтоб в час, когда
+    Ты скажешь «здравствуй», мог я улыбнуться.
+
+    Пусть звёзды в небе пересчитает кто-то,
+    А я считаю дни до нашей встречи.
+
+Условия использования
+
+Эту версию интерфейса ORBIT можно бесплатно скачивать, устанавливать,
+запускать для собственного использования и хранить её резервные копии.
+Для перепродажи, распространения интерфейса или включения его в другой
+продукт свяжитесь с Эриком Бьорном. За автором сохраняются права на его
+собственные материалы в пределах применимого права. Условия будущих
+версий могут отличаться.
+
+Эти условия не ограничивают права по отдельным лицензиям сторонних
+компонентов. Сведения о них находятся в папке Licenses. Музыка Classic
+опубликована Holizna на условиях CC0. На Iron Portcullis и графику эти
+условия не распространяются. Права остаются у соответствующих владельцев.
+
+
+
+
+
+
