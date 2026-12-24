@@ -4,11 +4,13 @@
 
 [**Скачать официальный релиз**](https://github.com/sezzce/ORBIT/releases/latest) · [Сайт и загрузка](https://seyyce.netlify.app/) · [Поддержать на Boosty](https://boosty.to/yukiiiiiiiiii)
 
-## Android 10+ · Бета 0.1.5
+## Android 10+ · Бета 0.1.6
 
-[Скачать APK для Android](https://github.com/sezzce/ORBIT/releases/download/v1.9.11/ORBIT-Android-0.1.5-beta.apk) · [Инструкция и лицензии](https://github.com/sezzce/ORBIT/releases/download/v1.9.11/ORBIT-Android-README.txt)
+[Скачать APK для Android](https://github.com/sezzce/ORBIT/releases/download/v1.9.11/ORBIT-Android-0.1.6-beta.apk) · [Инструкция и лицензии](https://github.com/sezzce/ORBIT/releases/download/v1.9.11/ORBIT-Android-README.txt)
 
-APK 6,70 МБ. Локальный режим без root, импорт собственных профилей AmneziaWG и WireGuard, выбор внешнего клиента WARP. SHA-256 файла APK — ED7CCD10405E655FA37D8AF33F3FB5004AA043D8FAFA9A1A50D33E452AADE27A. Выберите все приложения, только нужные или список исключений. Проверено на эмуляторе Android 13. Работа звонков и доступность у конкретных операторов не подтверждены.
+Музыка по умолчанию выключена. Включить её и выбрать громкость можно в разделе «Настройки → Музыка». Выбор сохраняется. При сворачивании ORBIT музыка останавливается.
+
+APK 6,70 МБ. Локальный режим без root, импорт собственных профилей AmneziaWG и WireGuard, выбор внешнего клиента WARP. SHA-256 файла APK — 4809960378B84F985C7ECB5B1335E4AF88834EF67109872E4F15282E76C76496. Выберите все приложения, только нужные или список исключений. Проверено на эмуляторе Android 13. Работа звонков и доступность у конкретных операторов не подтверждены.
 
 APK подписан ключом ORBIT. SHA-256 сертификата Android — 7A2844521A6CB7C672FEF9E5F433D5186359671E821A771063521AD28CCB9C8B. Android может запросить проверку установки вне магазина. Если система сообщает об угрозе, остановите установку. Не отключайте защиту.
 
@@ -48,6 +50,7 @@ SHA-256 файла ORBIT-1.9.11-Win64.zip
 В репозитории опубликованы документация и [условия использования](LICENSE.txt). Лицензии сторонних компонентов находятся в папке Licenses дистрибутива. Архив ORBIT-1.3-ThirdParty-Sources.zip содержит исходники соответствующих версий WinDivert и Cygwin.
 
 Связь и коммерческое лицензирование — sezzce@gmail.com
+
 
 
 
