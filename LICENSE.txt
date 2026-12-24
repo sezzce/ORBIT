@@ -1,4 +1,4 @@
-﻿ORBIT 1.9.4    /    ALT-Adaptive
+﻿ORBIT 1.9.11    /    ALT-Adaptive
 Windows interface by Erik Bjorn
 © 2026 Erik Bjorn
 Contact and commercial licensing • sezzce@gmail.com
@@ -76,6 +76,7 @@ Licenses/Music.txt for credits and the scope of the CC0 dedication.
 компонентов. Сведения о них находятся в папке Licenses. Музыка Classic
 опубликована Holizna на условиях CC0. На Iron Portcullis и графику эти
 условия не распространяются. Права остаются у соответствующих владельцев.
+
 
 
 
